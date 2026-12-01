@@ -1,0 +1,577 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7fff7;
+    color: #222;
+    overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 60px;
+
+    background: linear-gradient(135deg, #0b7a33, #15b84d);
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.logo h1 {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #ffe066;
+}
+
+.active-link {
+    color: #ffe066 !important;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 92vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, .45),
+            rgba(0, 0, 0, .45)),
+        url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    z-index: 2;
+
+    max-width: 900px;
+    padding: 20px;
+
+    animation: fadeUp 1.2s ease;
+}
+
+.badge {
+    display: inline-block;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+
+    padding: 10px 20px;
+    border-radius: 50px;
+
+    margin-bottom: 25px;
+
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.telugu {
+    color: #ffe066;
+    font-weight: 500;
+}
+
+.hero-content button {
+    margin-top: 25px;
+
+    padding: 16px 40px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #ffd54f;
+    color: #222;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.hero-content button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 213, 79, .4);
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    color: #0b7a33;
+    position: relative;
+}
+
+.section-title h2::after {
+    content: "";
+    width: 120px;
+    height: 4px;
+
+    background: #ffd54f;
+
+    display: block;
+    margin: 12px auto;
+    border-radius: 20px;
+}
+
+/* ================= COMMON SECTIONS ================= */
+
+.about,
+.components,
+.working,
+.assembly,
+.usage,
+.cost,
+.benefits,
+.video-section,
+.future {
+    padding: 90px 8%;
+}
+
+/* ================= ABOUT ================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    gap: 30px;
+}
+
+.about-card {
+    background: rgba(255,255,255,.7);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+
+    transition: .3s;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+}
+
+.about-card h3 {
+    color: #0b7a33;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    line-height: 1.9;
+}
+
+/* ================= COMPONENTS ================= */
+
+.component-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 30px;
+}
+
+.component-card {
+    background: white;
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+
+    transition: .4s;
+}
+
+.component-card:hover {
+    transform: translateY(-10px);
+}
+
+.component-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.component-card h3 {
+    padding: 20px 20px 10px;
+    color: #0b7a33;
+}
+
+.component-card p {
+    padding: 0 20px 25px;
+}
+
+/* ================= WORKING ================= */
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 25px;
+}
+
+.step {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+
+    position: relative;
+    transition: .3s;
+}
+
+.step:hover {
+    transform: scale(1.03);
+}
+
+.step span {
+    width: 55px;
+    height: 55px;
+
+    background: #0b7a33;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ================= ASSEMBLY ================= */
+
+.assembly-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 25px;
+}
+
+.assembly-card {
+    background: linear-gradient(135deg,#0b7a33,#15b84d);
+
+    color: white;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+
+    transition: .3s;
+}
+
+.assembly-card:hover {
+    transform: translateY(-8px);
+}
+
+.assembly-card h3 {
+    margin-bottom: 15px;
+}
+
+.assembly-card ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.assembly-card li {
+    margin-bottom: 10px;
+}
+
+/* ================= USAGE ================= */
+
+.usage-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    gap: 30px;
+}
+
+.usage-card {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.usage-card h3 {
+    color: #0b7a33;
+    margin-bottom: 20px;
+}
+
+.usage-card li {
+    margin-bottom: 12px;
+    line-height: 1.8;
+}
+
+/* ================= COST TABLE ================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    background: white;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+th {
+    background: #0b7a33;
+    color: white;
+}
+
+th,
+td {
+    padding: 18px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f3fff3;
+}
+
+/* ================= BENEFITS ================= */
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.benefit-card {
+    background: white;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-radius: 20px;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+
+    transition: .3s;
+}
+
+.benefit-card:hover {
+    background: #0b7a33;
+    color: white;
+    transform: translateY(-8px);
+}
+
+/* ================= VIDEO ================= */
+
+.video-container {
+    display: flex;
+    justify-content: center;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 1000px;
+    height: 550px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+/* ================= FUTURE ================= */
+
+.future-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+
+.future-card {
+    background: linear-gradient(135deg,#ffd54f,#ffe88b);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.future-card:hover {
+    transform: scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: linear-gradient(135deg,#0b7a33,#15b84d);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px) {
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .video-container iframe {
+        height: 420px;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .video-container iframe {
+        height: 280px;
+    }
+
+    .about,
+    .components,
+    .working,
+    .assembly,
+    .usage,
+    .cost,
+    .benefits,
+    .video-section,
+    .future {
+        padding: 70px 5%;
+    }
+
+}
+
+@media(max-width:480px) {
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content button {
+        width: 100%;
+    }
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+}

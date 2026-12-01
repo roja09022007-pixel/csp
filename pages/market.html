@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Marketplace</title>
+
+    <link rel="stylesheet" href="market.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Farmer Marketplace</h1>
+        <p>View crops listed by farmers</p>
+    </header>
+
+    <div class="search-container">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by farmer name or crop"
+            onkeyup="filterFarmers()">
+    </div>
+
+    <div id="statusMessage">
+        Loading farmers...
+    </div>
+
+    <div id="farmersContainer" class="farmers-container">
+    </div>
+
+    <script src="market.js"></script>
+
+</body>
+
+</html>

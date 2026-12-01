@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Schemes - AgriSmart</title>
+
+    <link rel="stylesheet" href="schemes.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <h1>Government Schemes</h1>
+        <p>Explore farming subsidies, loans & agricultural benefits</p>
+    </header>
+
+    <!-- ================= SEARCH ================= -->
+    <div class="search-box">
+        <input 
+            type="text"
+            id="searchInput"
+            placeholder="Search schemes (loan, subsidy, crop...)"
+            onkeyup="filterSchemes()"
+        >
+    </div>
+
+    <!-- ================= STATUS ================= -->
+    <div id="statusMessage" class="status">
+        Loading schemes...
+    </div>
+
+    <!-- ================= SCHEMES CONTAINER ================= -->
+    <div id="schemesContainer" class="schemes-container">
+        <!-- JS will inject scheme cards -->
+    </div>
+
+    <script src="schemes.js"></script>
+
+</body>
+
+</html>

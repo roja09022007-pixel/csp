@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriSmart Irrigation Hub</title>
+
+    <link rel="stylesheet" href="irrigation.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+            <h1>🌾 AgriSmart</h1>
+        </div>
+
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="market.html">Marketplace</a>
+            <a href="schemes.html">Schemes</a>
+            <a href="crops.html">Crop Guide</a>
+            <a href="#" class="active-link">Irrigation Hub</a>
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="badge">
+                SMART FARMING TECHNOLOGY
+            </span>
+
+            <h1>
+                Build Your Own Smart Irrigation System
+            </h1>
+
+            <p>
+                Save Water • Reduce Labor • Increase Yield
+            </p>
+
+            <p class="telugu">
+                నీటిని ఆదా చేయండి • శ్రమను తగ్గించండి • పంట దిగుబడిని పెంచండి
+            </p>
+
+            <a href="#components">
+                <button>Explore Components</button>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about">
+
+        <div class="section-title">
+            <h2>What is Smart Irrigation?</h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+
+                <h3>English</h3>
+
+                <p>
+                    Smart Irrigation is an automated watering system that
+                    uses sensors to monitor soil moisture, temperature,
+                    and humidity. Water is supplied only when crops need it,
+                    reducing wastage and improving crop health.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>తెలుగు</h3>
+
+                <p>
+                    స్మార్ట్ ఇరిగేషన్ అనేది మట్టి తేమ, ఉష్ణోగ్రత మరియు
+                    తేమ స్థాయిలను సెన్సర్ల ద్వారా పరిశీలించి అవసరమైనప్పుడు
+                    మాత్రమే నీటిని అందించే వ్యవస్థ. ఇది నీటి వృథాను తగ్గించి
+                    పంట ఆరోగ్యాన్ని మెరుగుపరుస్తుంది.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= COMPONENTS ================= -->
+
+    <section class="components" id="components">
+
+        <div class="section-title">
+            <h2>Required Components</h2>
+        </div>
+
+        <div class="component-grid">
+
+            <div class="component-card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+                    alt="ESP32">
+                <h3>ESP32 Controller</h3>
+                <p>
+                    Main microcontroller with built-in WiFi for automation.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758"
+                    alt="Sensor">
+                <h3>Soil Moisture Sensor</h3>
+                <p>
+                    Detects soil water content.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231"
+                    alt="Temperature Sensor">
+                <h3>DHT22 Sensor</h3>
+                <p>
+                    Measures temperature and humidity.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26"
+                    alt="Relay">
+                <h3>Relay Module</h3>
+                <p>
+                    Controls water pump automatically.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <img src="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f"
+                    alt="Pump">
+                <h3>Water Pump</h3>
+                <p>
+                    Supplies water to crops.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+                    alt="Tank">
+                <h3>Water Tank Sensor</h3>
+                <p>
+                    Monitors available water levels.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WORKING ================= -->
+
+    <section class="working">
+
+        <div class="section-title">
+            <h2>How It Works</h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="step">
+                <span>1</span>
+                Soil Moisture Sensor reads soil condition.
+            </div>
+
+            <div class="step">
+                <span>2</span>
+                ESP32 receives sensor data.
+            </div>
+
+            <div class="step">
+                <span>3</span>
+                Moisture threshold is checked.
+            </div>
+
+            <div class="step">
+                <span>4</span>
+                Relay turns ON water pump.
+            </div>
+
+            <div class="step">
+                <span>5</span>
+                Crops receive water automatically.
+            </div>
+
+            <div class="step">
+                <span>6</span>
+                Pump stops after required moisture.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ASSEMBLY GUIDE ================= -->
+
+    <section class="assembly">
+
+        <div class="section-title">
+            <h2>Assembly Guide</h2>
+        </div>
+
+        <div class="assembly-grid">
+
+            <div class="assembly-card">
+                <h3>Step 1</h3>
+                <p>
+                    Connect Soil Moisture Sensor
+                </p>
+
+                <ul>
+                    <li>VCC → 3.3V</li>
+                    <li>GND → GND</li>
+                    <li>AOUT → GPIO34</li>
+                </ul>
+            </div>
+
+            <div class="assembly-card">
+                <h3>Step 2</h3>
+                <p>
+                    Connect DHT22 Sensor
+                </p>
+
+                <ul>
+                    <li>VCC → 3.3V</li>
+                    <li>GND → GND</li>
+                    <li>DATA → GPIO17</li>
+                </ul>
+            </div>
+
+            <div class="assembly-card">
+                <h3>Step 3</h3>
+
+                <p>
+                    Connect Relay Module
+                </p>
+
+                <ul>
+                    <li>IN → GPIO26</li>
+                    <li>VCC → 5V</li>
+                    <li>GND → GND</li>
+                </ul>
+            </div>
+
+            <div class="assembly-card">
+                <h3>Step 4</h3>
+
+                <p>
+                    Connect Water Pump
+                </p>
+
+                <ul>
+                    <li>Pump → Relay</li>
+                    <li>Relay → 12V Supply</li>
+                    <li>Test Motor Output</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= USAGE GUIDE ================= -->
+
+    <section class="usage">
+
+        <div class="section-title">
+            <h2>How To Use</h2>
+        </div>
+
+        <div class="usage-container">
+
+            <div class="usage-card">
+
+                <h3>English Guide</h3>
+
+                <ol>
+                    <li>Install sensors in the field.</li>
+                    <li>Connect water pump.</li>
+                    <li>Power ON ESP32.</li>
+                    <li>Connect to WiFi.</li>
+                    <li>Monitor moisture values.</li>
+                    <li>Automatic irrigation begins.</li>
+                </ol>
+
+            </div>
+
+            <div class="usage-card">
+
+                <h3>తెలుగు మార్గదర్శిని</h3>
+
+                <ol>
+                    <li>పొలంలో సెన్సర్లను అమర్చండి.</li>
+                    <li>మోటార్ కనెక్ట్ చేయండి.</li>
+                    <li>ESP32 ఆన్ చేయండి.</li>
+                    <li>WiFi కనెక్ట్ చేయండి.</li>
+                    <li>తేమ స్థాయిలను పరిశీలించండి.</li>
+                    <li>ఆటోమేటిక్ నీటి పారుదల ప్రారంభమవుతుంది.</li>
+                </ol>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= COST ================= -->
+
+    <section class="cost">
+
+        <div class="section-title">
+            <h2>Estimated Cost</h2>
+        </div>
+
+        <table>
+
+            <tr>
+                <th>Component</th>
+                <th>Cost</th>
+            </tr>
+
+            <tr>
+                <td>ESP32</td>
+                <td>₹400 - ₹700</td>
+            </tr>
+
+            <tr>
+                <td>Moisture Sensor</td>
+                <td>₹150 - ₹300</td>
+            </tr>
+
+            <tr>
+                <td>DHT22</td>
+                <td>₹250 - ₹400</td>
+            </tr>
+
+            <tr>
+                <td>Relay Module</td>
+                <td>₹100</td>
+            </tr>
+
+            <tr>
+                <td>Water Pump</td>
+                <td>₹300 - ₹1000</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- ================= BENEFITS ================= -->
+
+    <section class="benefits">
+
+        <div class="section-title">
+            <h2>Benefits</h2>
+        </div>
+
+        <div class="benefit-grid">
+
+            <div class="benefit-card">💧 Save Water</div>
+
+            <div class="benefit-card">📈 Increase Yield</div>
+
+            <div class="benefit-card">⚡ Automation</div>
+
+            <div class="benefit-card">📱 Mobile Monitoring</div>
+
+            <div class="benefit-card">👨‍🌾 Less Labor</div>
+
+            <div class="benefit-card">💰 Low Cost</div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= VIDEO SECTION ================= -->
+
+   
+    <!-- ================= FUTURE ================= -->
+
+    <section class="future">
+
+        <div class="section-title">
+            <h2>Future Upgrades</h2>
+        </div>
+
+        <div class="future-grid">
+
+            <div class="future-card">
+                AI Irrigation Recommendation
+            </div>
+
+            <div class="future-card">
+                Weather Forecast Integration
+            </div>
+
+            <div class="future-card">
+                Solar Powered Irrigation
+            </div>
+
+            <div class="future-card">
+                Water Usage Analytics
+            </div>
+
+            <div class="future-card">
+                Crop Wise Suggestions
+            </div>
+
+            <div class="future-card">
+                Multi Farm Monitoring
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h3>AgriSmart Irrigation Hub</h3>
+
+        <p>
+            Smart Water Management For Modern Farming
+        </p>
+
+    </footer>
+
+    <script src="irrigation.js"></script>
+
+</body>
+
+</html>
